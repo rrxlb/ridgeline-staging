@@ -1,0 +1,6 @@
+[package]
+name = "ridgeline-staging"
+version = "0.1.0"
+edition = "2021"
+description = "Draw a layered mountain landscape as an SVG with a small Rust CLI."
+publish = false
